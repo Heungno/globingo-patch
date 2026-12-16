@@ -1,0 +1,802 @@
+[
+  {
+    "id": "animals_kor_jindo",
+    "category": "animals",
+    "emoji": "🐕",
+    "prompt": "진돗개",
+    "promptEn": "Jindo Dog",
+    "countryId": "KOR",
+    "lat": 37.5665,
+    "lng": 126.978,
+    "continent": "아시아",
+    "hint": "한반도 남쪽 나라의 천연기념물로 지정된 충견이에요.",
+    "fact": "진돗개는 천연기념물 제53호로, 귀가 쫑긋 서고 꼬리가 둥글게 말린 토종개예요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A loyal dog breed designated as a natural monument in the country on the southern Korean Peninsula.",
+        "fact": "The Jindo dog is Korean Natural Monument No. 53, a native breed with upright ears and a curled tail."
+      },
+      "ja": {
+        "prompt": "チンド（珍島犬）",
+        "hint": "朝鮮半島の南にある国で天然記念物に指定された忠犬です。",
+        "fact": "チンドは韓国の天然記念物第53号で、耳がピンと立ち、尾がくるりと巻いた在来犬です。"
+      },
+      "zh": {
+        "prompt": "珍岛犬",
+        "hint": "朝鲜半岛南部国家指定为天然纪念物的忠犬。",
+        "fact": "珍岛犬是韩国天然纪念物第53号，耳朵直立、尾巴卷成圆形的本土犬。"
+      },
+      "es": {
+        "prompt": "Perro Jindo",
+        "hint": "Es un perro fiel declarado monumento natural en el país del sur de la península de Corea.",
+        "fact": "El perro Jindo es el Monumento Natural n.º 53 de Corea del Sur, una raza autóctona de orejas erguidas y cola enroscada."
+      },
+      "fr": {
+        "prompt": "Chien Jindo",
+        "hint": "C'est un chien fidèle classé monument naturel dans le pays au sud de la péninsule coréenne.",
+        "fact": "Le chien Jindo est le monument naturel n° 53 de la Corée du Sud, une race locale aux oreilles dressées et à la queue enroulée."
+      }
+    }
+  },
+  {
+    "id": "animals_jpn_shiba",
+    "category": "animals",
+    "emoji": "🐕",
+    "prompt": "시바견",
+    "promptEn": "Shiba Inu",
+    "countryId": "JPN",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "continent": "아시아",
+    "hint": "동아시아 섬나라 혼슈가 원산지인 작은 사냥개예요.",
+    "fact": "시바견은 1936년 일본의 천연기념물로 지정된 6가지 토종개 가운데 하나예요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A small hunting dog originally from Honshu, the main island of an East Asian island country.",
+        "fact": "The Shiba Inu is one of six native Japanese dog breeds designated as natural monuments in 1936."
+      },
+      "ja": {
+        "prompt": "柴犬",
+        "hint": "東アジアの島国・本州原産の小型の猟犬です。",
+        "fact": "柴犬は1936年に日本の天然記念物に指定された6種の日本犬のひとつです。"
+      },
+      "zh": {
+        "prompt": "柴犬",
+        "hint": "起源于东亚岛国本州的小型猎犬。",
+        "fact": "柴犬是1936年被指定为日本天然纪念物的六种日本本土犬之一。"
+      },
+      "es": {
+        "prompt": "Shiba Inu",
+        "hint": "Es un pequeño perro de caza originario de Honshu, la isla principal de un país insular de Asia Oriental.",
+        "fact": "El Shiba Inu es una de las seis razas caninas japonesas declaradas monumento natural en 1936."
+      },
+      "fr": {
+        "prompt": "Shiba Inu",
+        "hint": "C'est un petit chien de chasse originaire de Honshu, l'île principale d'un pays insulaire d'Asie de l'Est.",
+        "fact": "Le Shiba Inu est l'une des six races de chiens japonais classées monuments naturels en 1936."
+      }
+    }
+  },
+  {
+    "id": "animals_chn_panda",
+    "category": "animals",
+    "emoji": "🐼",
+    "prompt": "자이언트 판다",
+    "promptEn": "Giant Panda",
+    "countryId": "CHN",
+    "lat": 36.2153,
+    "lng": 106.1484,
+    "continent": "아시아",
+    "hint": "대나무 숲이 많은 아시아 대국의 국보 동물이에요.",
+    "fact": "자이언트 판다는 하루의 절반 넘는 시간을 대나무를 먹으며 보내요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A national treasure animal of a large Asian country with many bamboo forests.",
+        "fact": "The giant panda spends more than half of each day eating bamboo."
+      },
+      "ja": {
+        "prompt": "ジャイアントパンダ",
+        "hint": "竹林の多いアジアの大国の国宝動物です。",
+        "fact": "ジャイアントパンダは1日の半分以上の時間をタケを食べて過ごします。"
+      },
+      "zh": {
+        "prompt": "大熊猫",
+        "hint": "竹林茂密的亚洲大国的国宝动物。",
+        "fact": "大熊猫每天有一半以上的时间都在吃竹子。"
+      },
+      "es": {
+        "prompt": "Panda gigante",
+        "hint": "Es el animal tesoro nacional de un gran país asiático con muchos bosques de bambú.",
+        "fact": "El panda gigante pasa más de la mitad del día comiendo bambú."
+      },
+      "fr": {
+        "prompt": "Panda géant",
+        "hint": "C'est l'animal trésor national d'un grand pays d'Asie riche en forêts de bambous.",
+        "fact": "Le panda géant passe plus de la moitié de sa journée à manger du bambou."
+      }
+    }
+  },
+  {
+    "id": "animals_ind_bengal_tiger",
+    "category": "animals",
+    "emoji": "🐅",
+    "prompt": "벵골호랑이",
+    "promptEn": "Bengal Tiger",
+    "countryId": "IND",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "continent": "아시아",
+    "hint": "남아시아 아대륙에서 '국민 동물'로 불리는 호랑이예요.",
+    "fact": "벵골호랑이는 인도의 국수(國獸)로, 야생 개체 수가 줄어 보호에 힘쓰고 있어요.",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A tiger known as the national animal of a South Asian subcontinent country.",
+        "fact": "The Bengal tiger is India's national animal, and conservation efforts aim to protect its declining wild population."
+      },
+      "ja": {
+        "prompt": "ベンガルトラ",
+        "hint": "南アジアの亜大陸で「国民的動物」と呼ばれるトラです。",
+        "fact": "ベンガルトラはインドの国獣で、減りつつある野生の個体を守る保護活動が行われています。"
+      },
+      "zh": {
+        "prompt": "孟加拉虎",
+        "hint": "南亚次大陆被称为“国民动物”的老虎。",
+        "fact": "孟加拉虎是印度的国兽，人们正努力保护不断减少的野生种群。"
+      },
+      "es": {
+        "prompt": "Tigre de Bengala",
+        "hint": "Es el tigre conocido como el animal nacional de un país del subcontinente del sur de Asia.",
+        "fact": "El tigre de Bengala es el animal nacional de la India y se trabaja para proteger su población salvaje en declive."
+      },
+      "fr": {
+        "prompt": "Tigre du Bengale",
+        "hint": "C'est le tigre surnommé l'animal national d'un pays du sous-continent sud-asiatique.",
+        "fact": "Le tigre du Bengale est l'animal national de l'Inde et sa population sauvage en déclin fait l'objet de programmes de protection."
+      }
+    }
+  },
+  {
+    "id": "animals_idn_komodo",
+    "category": "animals",
+    "emoji": "🦎",
+    "prompt": "코모도왕도마뱀",
+    "promptEn": "Komodo Dragon",
+    "countryId": "IDN",
+    "lat": 0.0564,
+    "lng": 101.4396,
+    "continent": "아시아",
+    "hint": "동남아시아 섬나라의 코모도 섬에 사는 세계 최대 도마뱀.",
+    "fact": "코모도왕도마뱀은 몸길이 3m, 몸무게 70kg 이상까지 자라며 코모도국립공원에서 보호돼요.",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "The world's largest lizard, living on Komodo Island in a Southeast Asian archipelago.",
+        "fact": "Komodo dragons can grow up to 3 m long and weigh over 70 kg, and are protected in Komodo National Park."
+      },
+      "ja": {
+        "prompt": "コモドオオトカゲ",
+        "hint": "東南アジアの島国にあるコモド島にすむ世界最大のトカゲです。",
+        "fact": "コモドオオトカゲは体長3m、体重70kg以上にもなり、コモド国立公園で保護されています。"
+      },
+      "zh": {
+        "prompt": "科莫多巨蜥",
+        "hint": "生活在东南亚群岛国家科莫多岛的世界最大蜥蜴。",
+        "fact": "科莫多巨蜥体长可达3米、体重超过70公斤，在科莫多国家公园受到保护。"
+      },
+      "es": {
+        "prompt": "Dragón de Komodo",
+        "hint": "Es el lagarto más grande del mundo y vive en la isla de Komodo, en un país archipelágico del sudeste asiático.",
+        "fact": "El dragón de Komodo puede medir hasta 3 m y pesar más de 70 kg, y está protegido en el Parque Nacional de Komodo."
+      },
+      "fr": {
+        "prompt": "Dragon de Komodo",
+        "hint": "C'est le plus grand lézard du monde, qui vit sur l'île de Komodo, dans un pays insulaire d'Asie du Sud-Est.",
+        "fact": "Le dragon de Komodo peut mesurer jusqu'à 3 m et peser plus de 70 kg ; il est protégé dans le parc national de Komodo."
+      }
+    }
+  },
+  {
+    "id": "animals_gbr_bulldog",
+    "category": "animals",
+    "emoji": "🐶",
+    "prompt": "불독",
+    "promptEn": "Bulldog",
+    "countryId": "GBR",
+    "lat": 51.5072,
+    "lng": -0.1276,
+    "continent": "유럽",
+    "hint": "유럽 서쪽 섬나라를 상징하는 주름진 얼굴의 개예요.",
+    "fact": "잉글리시 불독은 투견이 금지된 뒤 온순한 반려견으로 개량된 영국의 상징적인 견종이에요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A wrinkled-faced dog that symbolizes an island country in western Europe.",
+        "fact": "The English Bulldog, once bred for bull-baiting, was later developed into a gentle companion and is a symbol of Britain."
+      },
+      "ja": {
+        "prompt": "ブルドッグ",
+        "hint": "西ヨーロッパの島国を象徴する、しわのある顔の犬です。",
+        "fact": "イングリッシュ・ブルドッグは闘牛犬遊びが禁止された後に穏やかな伴侶犬へ改良され、英国を象徴する犬種になりました。"
+      },
+      "zh": {
+        "prompt": "斗牛犬",
+        "hint": "象征西欧岛国的满脸皱纹的狗。",
+        "fact": "英国斗牛犬在斗牛活动被禁止后改良为温顺的伴侣犬，是英国的象征性犬种。"
+      },
+      "es": {
+        "prompt": "Bulldog",
+        "hint": "Es un perro de cara arrugada que simboliza a un país insular de Europa occidental.",
+        "fact": "El bulldog inglés, criado antaño para peleas con toros, se convirtió después en un tranquilo perro de compañía y es un símbolo de Reino Unido."
+      },
+      "fr": {
+        "prompt": "Bouledogue",
+        "hint": "C'est un chien au visage ridé qui symbolise un pays insulaire d'Europe de l'Ouest.",
+        "fact": "Le bouledogue anglais, autrefois élevé pour les combats contre les taureaux, est devenu un chien de compagnie doux et un symbole du Royaume-Uni."
+      }
+    }
+  },
+  {
+    "id": "animals_fra_rooster",
+    "category": "animals",
+    "emoji": "🐓",
+    "prompt": "갈리아 수탉",
+    "promptEn": "Gallic Rooster",
+    "countryId": "FRA",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "continent": "유럽",
+    "hint": "유럽 서쪽 '육각형 지도' 나라의 국가 상징인 수탉이에요.",
+    "fact": "갈리아 수탉은 프랑스의 상징으로, 라틴어 '갈루스'가 수탉을 뜻하는 데서 이름이 왔어요.",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A rooster that is a national symbol of the hexagonal country in western Europe.",
+        "fact": "The Gallic Rooster is a symbol of France; its name comes from the Latin 'gallus', meaning rooster."
+      },
+      "ja": {
+        "prompt": "ガリアの雄鶏",
+        "hint": "西ヨーロッパの「六角形の地図」の国の国家的シンボルである雄鶏です。",
+        "fact": "ガリアの雄鶏はフランスの象徴で、ラテン語の「ガッルス」が雄鶏を意味することに由来します。"
+      },
+      "zh": {
+        "prompt": "高卢雄鸡",
+        "hint": "西欧“六边形地图”国家的国家象征公鸡。",
+        "fact": "高卢雄鸡是法国的象征，其名称源自拉丁语“gallus”，意为公鸡。"
+      },
+      "es": {
+        "prompt": "Gallo galo",
+        "hint": "Es el gallo símbolo nacional del país con forma de hexágono en Europa occidental.",
+        "fact": "El gallo galo es un símbolo de Francia; su nombre proviene del latín 'gallus', que significa gallo."
+      },
+      "fr": {
+        "prompt": "Coq gaulois",
+        "hint": "C'est le coq, symbole national du pays en forme d'hexagone en Europe de l'Ouest.",
+        "fact": "Le coq gaulois est un symbole de la France ; son nom vient du latin « gallus », qui signifie coq."
+      }
+    }
+  },
+  {
+    "id": "animals_che_saint_bernard",
+    "category": "animals",
+    "emoji": "🐕‍🦺",
+    "prompt": "세인트버나드",
+    "promptEn": "Saint Bernard",
+    "countryId": "CHE",
+    "lat": 46.948,
+    "lng": 7.4474,
+    "continent": "유럽",
+    "hint": "알프스 산맥의 눈 덮인 산길에서 조난자를 구하던 대형견이에요.",
+    "fact": "세인트버나드는 스위스 알프스의 그레이트 세인트버나드 수도원에서 구조견으로 길러졌어요.",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A large dog once used to rescue travelers on snowy Alpine mountain paths.",
+        "fact": "The Saint Bernard was raised as a rescue dog at the Great St Bernard Monastery in the Swiss Alps."
+      },
+      "ja": {
+        "prompt": "セント・バーナード",
+        "hint": "アルプス山脈の雪の山道で遭難者を救助していた大型犬です。",
+        "fact": "セント・バーナードはスイス・アルプスのグラン・サン・ベルナール修道院で救助犬として育てられました。"
+      },
+      "zh": {
+        "prompt": "圣伯纳犬",
+        "hint": "曾在阿尔卑斯山积雪山路上搜救遇险者的大型犬。",
+        "fact": "圣伯纳犬是在瑞士阿尔卑斯大圣伯纳修道院被培育为搜救犬的。"
+      },
+      "es": {
+        "prompt": "San Bernardo",
+        "hint": "Es un perro grande que rescataba a viajeros en los caminos nevados de los Alpes.",
+        "fact": "El San Bernardo se crió como perro de rescate en el monasterio del Gran San Bernardo, en los Alpes suizos."
+      },
+      "fr": {
+        "prompt": "Saint-Bernard",
+        "hint": "C'est un grand chien qui secourait les voyageurs sur les chemins enneigés des Alpes.",
+        "fact": "Le Saint-Bernard était élevé comme chien de secours au monastère du Grand-Saint-Bernard, dans les Alpes suisses."
+      }
+    }
+  },
+  {
+    "id": "animals_isl_horse",
+    "category": "animals",
+    "emoji": "🐎",
+    "prompt": "아이슬란드 말",
+    "promptEn": "Icelandic Horse",
+    "countryId": "ISL",
+    "lat": 65.3204,
+    "lng": -19.874,
+    "continent": "유럽",
+    "hint": "북대서양 화산섬 나라의, 5가지 걸음걸이를 가진 작은 말이에요.",
+    "fact": "아이슬란드 말은 약 1,000년 동안 다른 품종과 섞이지 않고 순혈을 지켜 온 품종이에요.",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A small horse with five gaits from a volcanic island country in the North Atlantic.",
+        "fact": "The Icelandic Horse has been kept pure without crossbreeding for about 1,000 years."
+      },
+      "ja": {
+        "prompt": "アイスランドホース",
+        "hint": "北大西洋の火山島の国にすむ、5種類の歩き方を持つ小型の馬です。",
+        "fact": "アイスランドホースは約1000年にわたり他品種と交配されず、純血を保ってきました。"
+      },
+      "zh": {
+        "prompt": "冰岛马",
+        "hint": "北大西洋火山岛国拥有五种步法的小型马。",
+        "fact": "冰岛马约一千年来没有与其他品种杂交，保持着纯正血统。"
+      },
+      "es": {
+        "prompt": "Caballo islandés",
+        "hint": "Es un caballo pequeño con cinco tipos de marcha de un país volcánico ubicado en el Atlántico Norte.",
+        "fact": "El caballo islandés se ha mantenido puro sin cruces durante unos 1.000 años."
+      },
+      "fr": {
+        "prompt": "Cheval islandais",
+        "hint": "C'est un petit cheval aux cinq allures d'un pays volcanique du Atlantique Nord.",
+        "fact": "Le cheval islandais est resté de race pure sans croisements pendant environ 1 000 ans."
+      }
+    }
+  },
+  {
+    "id": "animals_mdg_lemur",
+    "category": "animals",
+    "emoji": "🐒",
+    "prompt": "여우원숭이",
+    "promptEn": "Ring-tailed Lemur",
+    "countryId": "MDG",
+    "lat": -17.9137,
+    "lng": 46.8724,
+    "continent": "아프리카",
+    "hint": "아프리카 동남쪽 큰 섬 나라에만 사는 원숭이를 닮은 영장류예요.",
+    "fact": "꼬리감는여우원숭이는 마다가스카르에만 사는 고유종으로, 검고 흰 고리무늬 꼬리가 특징이에요.",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A primate that looks like a monkey and lives only in a large island country southeast of Africa.",
+        "fact": "The ring-tailed lemur is found only in Madagascar and is known for its black-and-white ringed tail."
+      },
+      "ja": {
+        "prompt": "ワオキツネザル",
+        "hint": "アフリカ南東の大きな島国にだけすむ、サルに似た霊長類です。",
+        "fact": "ワオキツネザルはマダガスカルだけにすむ固有種で、白黒の縞模様の尾が特徴です。"
+      },
+      "zh": {
+        "prompt": "环尾狐猴",
+        "hint": "只生活在非洲东南部大岛国的像猴子一样的灵长类动物。",
+        "fact": "环尾狐猴是马达加斯加特有的物种，以黑白相间的环纹尾巴为特征。"
+      },
+      "es": {
+        "prompt": "Lémur de cola anillada",
+        "hint": "Es un primate parecido a un mono que vive solo en un gran país insular al sureste de África.",
+        "fact": "El lémur de cola anillada es endémico de Madagascar y se caracteriza por su cola de anillos blancos y negros."
+      },
+      "fr": {
+        "prompt": "Lémur catta",
+        "hint": "C'est un primate proche du singe qui ne vit que dans un grand pays insulaire au sud-est de l'Afrique.",
+        "fact": "Le lémur catta est endémique de Madagascar et se reconnaît à sa queue rayée noire et blanche."
+      }
+    }
+  },
+  {
+    "id": "animals_tza_lion",
+    "category": "animals",
+    "emoji": "🦁",
+    "prompt": "사자",
+    "promptEn": "Lion",
+    "countryId": "TZA",
+    "lat": -6.6061,
+    "lng": 34.4066,
+    "continent": "아프리카",
+    "hint": "세렝게티 초원이 있는 동아프리카 나라를 대표하는 '백수의 왕'이에요.",
+    "fact": "탄자니아의 세렝게티국립공원은 아프리카 사자가 많이 사는 곳 중 하나예요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The 'king of beasts' representing an East African country home to the Serengeti plains.",
+        "fact": "Tanzania's Serengeti National Park is one of the places with the largest populations of African lions."
+      },
+      "ja": {
+        "prompt": "ライオン",
+        "hint": "セレンゲティ草原がある東アフリカの国を代表する「百獣の王」です。",
+        "fact": "タンザニアのセレンゲティ国立公園は、アフリカライオンが多くすむ場所のひとつです。"
+      },
+      "zh": {
+        "prompt": "狮子",
+        "hint": "代表拥有塞伦盖蒂草原的东非国家的“百兽之王”。",
+        "fact": "坦桑尼亚的塞伦盖蒂国家公园是非洲狮数量最多的地区之一。"
+      },
+      "es": {
+        "prompt": "León",
+        "hint": "Es el 'rey de los animales' que representa a un país de África Oriental donde está la llanura del Serengueti.",
+        "fact": "El Parque Nacional del Serengueti, en Tanzania, es uno de los lugares con más leones africanos."
+      },
+      "fr": {
+        "prompt": "Lion",
+        "hint": "C'est le « roi des animaux » qui représente un pays d'Afrique de l'Est où se trouve la plaine du Serengeti.",
+        "fact": "Le parc national du Serengeti, en Tanzanie, est l'un des endroits où vivent le plus de lions d'Afrique."
+      }
+    }
+  },
+  {
+    "id": "animals_zaf_penguin",
+    "category": "animals",
+    "emoji": "🐧",
+    "prompt": "아프리카펭귄",
+    "promptEn": "African Penguin",
+    "countryId": "ZAF",
+    "lat": -25.7479,
+    "lng": 28.2293,
+    "continent": "아프리카",
+    "hint": "아프리카 남쪽 끝 나라의 해변에 사는, 당나귀 울음소리를 내는 펭귄이에요.",
+    "fact": "아프리카펭귄은 남아프리카공화국 케이프타운 주변 해안에 살며 '잭애스 펭귄'이라고도 불려요.",
+    "difficulty": 3,
+    "i18n": {
+      "en": {
+        "hint": "A penguin that brays like a donkey and lives on the coast of the country at the southern tip of Africa.",
+        "fact": "The African penguin lives along the coast around Cape Town, South Africa, and is also called the 'jackass penguin'."
+      },
+      "ja": {
+        "prompt": "ケープペンギン",
+        "hint": "アフリカ南端の国の海岸にすむ、ロバのような声で鳴くペンギンです。",
+        "fact": "ケープペンギンは南アフリカのケープタウン周辺の海岸にすみ、「ジャッキーアスペンギン」とも呼ばれます。"
+      },
+      "zh": {
+        "prompt": "非洲企鹅",
+        "hint": "生活在非洲南端国家海岸、叫声像驴的企鹅。",
+        "fact": "非洲企鹅生活在南非开普敦周边的海岸，也被称为“驴企鹅”。"
+      },
+      "es": {
+        "prompt": "Pingüino africano",
+        "hint": "Es un pingüino que rebuzna como un burro y vive en la costa del país en el extremo sur de África.",
+        "fact": "El pingüino africano vive en la costa de Ciudad del Cabo, Sudáfrica, y también se le llama 'pingüino burro'."
+      },
+      "fr": {
+        "prompt": "Manchot du Cap",
+        "hint": "C'est un manchot qui braie comme un âne et vit sur la côte du pays à l'extrême sud de l'Afrique.",
+        "fact": "Le manchot du Cap vit sur la côte autour du Cap, en Afrique du Sud ; son cri ressemble au braiement de l'âne."
+      }
+    }
+  },
+  {
+    "id": "animals_ken_giraffe",
+    "category": "animals",
+    "emoji": "🦒",
+    "prompt": "기린",
+    "promptEn": "Giraffe",
+    "countryId": "KEN",
+    "lat": 0.6669,
+    "lng": 37.5323,
+    "continent": "아프리카",
+    "hint": "동아프리카 사바나의 상징인 '마사이기린'이 사는 나라예요.",
+    "fact": "마사이기린은 케냐와 탄자니아의 사바나에 주로 살며, 현존하는 육상 동물 가운데 가장 키가 커요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "The country where the Masai giraffe, a symbol of the East African savanna, lives.",
+        "fact": "The Masai giraffe lives mainly in the savannas of Kenya and Tanzania and is the tallest living land animal."
+      },
+      "ja": {
+        "prompt": "キリン",
+        "hint": "東アフリカのサバンナの象徴「マサイキリン」がすむ国です。",
+        "fact": "マサイキリンはケニアとタンザニアのサバンナに主にすみ、現存する陸上動物で最も背が高いです。"
+      },
+      "zh": {
+        "prompt": "长颈鹿",
+        "hint": "东非稀树草原的象征“马赛长颈鹿”生活的国家。",
+        "fact": "马赛长颈鹿主要生活在肯尼亚和坦桑尼亚的稀树草原，是现存最高的陆生动物。"
+      },
+      "es": {
+        "prompt": "Jirafa",
+        "hint": "Es el país donde vive la jirafa masái, símbolo de la sabana de África Oriental.",
+        "fact": "La jirafa masái vive principalmente en las sabanas de Kenia y Tanzania y es el animal terrestre vivo más alto."
+      },
+      "fr": {
+        "prompt": "Girafe",
+        "hint": "C'est le pays où vit la girafe masaï, symbole de la savane d'Afrique de l'Est.",
+        "fact": "La girafe masaï vit principalement dans les savanes du Kenya et de la Tanzanie et c'est l'animal terrestre vivant le plus grand."
+      }
+    }
+  },
+  {
+    "id": "animals_mex_axolotl",
+    "category": "animals",
+    "emoji": "🦎",
+    "prompt": "아홀로틀",
+    "promptEn": "Axolotl",
+    "countryId": "MEX",
+    "lat": 19.4326,
+    "lng": -99.1332,
+    "continent": "북아메리카",
+    "hint": "중앙 아메리카 나라의 호수에 사는, 평생 아가미가 달린 도롱뇽이에요.",
+    "fact": "아홀로틀은 멕시코시티 남쪽 소치밀코 호수가 원산이며, 다친 다리와 심장까지 다시 자라게 하는 재생 능력으로 유명해요.",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A salamander that keeps its gills for life and lives in lakes in a Central American country.",
+        "fact": "The axolotl is native to Lake Xochimilco south of Mexico City and is famous for regenerating damaged limbs and even parts of its heart."
+      },
+      "ja": {
+        "prompt": "アホロートル",
+        "hint": "中央アメリカの国の湖にすみ、一生えらを持つサンショウウオです。",
+        "fact": "アホロートルはメキシコシティ南のソチミルコ湖が原産で、傷ついた手足や心臓までも再生する能力で知られています。"
+      },
+      "zh": {
+        "prompt": "美西螈",
+        "hint": "生活在中美洲国家湖泊中、终生保留鳃的蝾螈。",
+        "fact": "美西螈原产于墨西哥城以南的霍奇米尔科湖，以能再生受伤的四肢甚至部分心脏而闻名。"
+      },
+      "es": {
+        "prompt": "Ajolote",
+        "hint": "Es una salamandra que conserva sus branquias toda la vida y vive en lagos de un país de América Central.",
+        "fact": "El ajolote es originario del lago de Xochimilco, al sur de Ciudad de México, y es famoso por regenerar extremidades dañadas e incluso parte del corazón."
+      },
+      "fr": {
+        "prompt": "Axolotl",
+        "hint": "C'est une salamandre qui garde ses branchies toute sa vie et vit dans les lacs d'un pays d'Amérique centrale.",
+        "fact": "L'axolotl est originaire du lac de Xochimilco, au sud de Mexico, et est célèbre pour sa capacité à régénérer ses membres blessés et même une partie de son cœur."
+      }
+    }
+  },
+  {
+    "id": "animals_usa_eagle",
+    "category": "animals",
+    "emoji": "🦅",
+    "prompt": "흰머리수리",
+    "promptEn": "Bald Eagle",
+    "countryId": "USA",
+    "lat": 37.9735,
+    "lng": -90.2382,
+    "continent": "북아메리카",
+    "hint": "북아메리카 대국의 국조(國鳥)인, 하얀 머리와 노란 부리가 특징인 맹금류예요.",
+    "fact": "흰머리수리는 1782년부터 미국의 국조로 쓰였고, 2007년에 위기종 목록에서 빠졌어요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A bird of prey with a white head and yellow beak that is the national bird of a large North American country.",
+        "fact": "The bald eagle has been the national bird of the United States since 1782 and was removed from the endangered species list in 2007."
+      },
+      "ja": {
+        "prompt": "ハクトウワシ",
+        "hint": "北アメリカの大国の国鳥で、白い頭と黄色いくちばしが特徴の猛禽類です。",
+        "fact": "ハクトウワシは1782年からアメリカ合衆国の国鳥とされ、2007年に絶滅危惧種リストから外れました。"
+      },
+      "zh": {
+        "prompt": "白头海雕",
+        "hint": "北美大国的国鸟，白头黄喙的猛禽。",
+        "fact": "白头海雕自1782年起被定为美国国鸟，2007年从濒危物种名单中移除。"
+      },
+      "es": {
+        "prompt": "Águila calva",
+        "hint": "Es un ave rapaz de cabeza blanca y pico amarillo, ave nacional de un gran país de América del Norte.",
+        "fact": "El águila calva es el ave nacional de Estados Unidos desde 1782 y salió de la lista de especies en peligro en 2007."
+      },
+      "fr": {
+        "prompt": "Pygargue à tête blanche",
+        "hint": "C'est un rapace à tête blanche et au bec jaune, oiseau national d'un grand pays d'Amérique du Nord.",
+        "fact": "Le pygargue à tête blanche est l'oiseau national des États-Unis depuis 1782 et a quitté la liste des espèces menacées en 2007."
+      }
+    }
+  },
+  {
+    "id": "animals_can_beaver",
+    "category": "animals",
+    "emoji": "🦫",
+    "prompt": "비버",
+    "promptEn": "Beaver",
+    "countryId": "CAN",
+    "lat": 45.4215,
+    "lng": -75.6972,
+    "continent": "북아메리카",
+    "hint": "북아메리카 북쪽 넓은 나라의 상징인, 댐을 짓는 반수생 설치류예요.",
+    "fact": "비버는 캐나다의 국수(國獸)로, 나무를 갉아 댐을 만들어 서식지를 지켜요.",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A semi-aquatic rodent that builds dams and is a symbol of the large country in northern North America.",
+        "fact": "The beaver is Canada's national animal and fells trees to build dams that protect its habitat."
+      },
+      "ja": {
+        "prompt": "ビーバー",
+        "hint": "北アメリカ北部の広い国の象徴で、ダムを作る半水生のげっ歯類です。",
+        "fact": "ビーバーはカナダの国獣で、木をかじってダムを作り、すみかを守ります。"
+      },
+      "zh": {
+        "prompt": "河狸",
+        "hint": "北美北部大国的象征，会筑坝的半水生啮齿动物。",
+        "fact": "河狸是加拿大的国兽，会啃倒树木筑坝来保护栖息地。"
+      },
+      "es": {
+        "prompt": "Castor",
+        "hint": "Es un roedor semiacuático que construye presas y es símbolo del gran país del norte de América del Norte.",
+        "fact": "El castor es el animal nacional de Canadá y roe árboles para construir presas que protegen su hábitat."
+      },
+      "fr": {
+        "prompt": "Castor",
+        "hint": "C'est un rongeur semi-aquatique qui construit des barrages et symbolise le grand pays du nord de l'Amérique du Nord.",
+        "fact": "Le castor est l'animal national du Canada ; il ronge des arbres pour construire des barrages qui protègent son habitat."
+      }
+    }
+  },
+  {
+    "id": "animals_per_alpaca",
+    "category": "animals",
+    "emoji": "🦙",
+    "prompt": "알파카",
+    "promptEn": "Alpaca",
+    "countryId": "PER",
+    "lat": -7.4283,
+    "lng": -73.9831,
+    "continent": "남아메리카",
+    "hint": "안데스산맥 중턱, 고대 잉카 문명이 있던 나라의 털복숭이 낙타 친척이에요.",
+    "fact": "알파카는 페루와 볼리비아의 안데스 고원에서 6,000년 넘게 길러 온 가축으로, 잉카 시대부터 부드러운 털로 직물을 짰어요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "A woolly relative of the camel from the Andean country where the Inca civilization flourished.",
+        "fact": "The alpaca has been domesticated in the Peruvian and Bolivian Andes for over 6,000 years, and its soft wool was woven into textiles since Inca times."
+      },
+      "ja": {
+        "prompt": "アルパカ",
+        "hint": "アンデス山脈の中腹、古代インカ文明のあった国のふわふわなラクダの仲間です。",
+        "fact": "アルパカはペルーとボリビアのアンデス高原で6000年以上前から飼われてきた家畜で、インカ時代から柔らかい毛で織物を作ってきました。"
+      },
+      "zh": {
+        "prompt": "羊驼",
+        "hint": "安第斯山脉中段、古代印加文明所在国家的毛茸茸骆驼亲戚。",
+        "fact": "羊驼在秘鲁和玻利维亚的安第斯高原已被驯养六千多年，印加时代起人们就用它柔软的毛纺织。"
+      },
+      "es": {
+        "prompt": "Alpaca",
+        "hint": "Es un pariente lanudo del camello, propio del país andino donde floreció la civilización inca.",
+        "fact": "La alpaca se domesticó en los Andes de Perú y Bolivia hace más de 6.000 años, y su suave lana se usó para tejidos desde la época inca."
+      },
+      "fr": {
+        "prompt": "Alpaga",
+        "hint": "C'est un cousin laineux du chameau originaire du pays andin où s'épanouissait la civilisation inca.",
+        "fact": "L'alpaga est domestiqué dans les Andes du Pérou et de Bolivie depuis plus de 6 000 ans, et sa laine douce servait déjà à tisser à l'époque inca."
+      }
+    }
+  },
+  {
+    "id": "animals_bra_jaguar",
+    "category": "animals",
+    "emoji": "🐆",
+    "prompt": "재규어",
+    "promptEn": "Jaguar",
+    "countryId": "BRA",
+    "lat": -15.7975,
+    "lng": -47.8919,
+    "continent": "남아메리카",
+    "hint": "남아메리카 최대 나라의 아마존 열대우림에 사는 점박이 대형 고양잇과 동물이에요.",
+    "fact": "재규어는 아메리카 대륙에서 가장 큰 고양잇과 동물로, 물속에서도 사냥을 잘해요.",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A spotted big cat that lives in the Amazon rainforest of the largest country in South America.",
+        "fact": "The jaguar is the largest cat in the Americas and is a skilled hunter even in the water."
+      },
+      "ja": {
+        "prompt": "ジャガー",
+        "hint": "南アメリカ最大の国のアマゾン熱帯雨林にすむ、斑点のある大型ネコ科動物です。",
+        "fact": "ジャガーはアメリカ大陸で最大のネコ科動物で、水中でも上手に狩りをします。"
+      },
+      "zh": {
+        "prompt": "美洲豹",
+        "hint": "生活在南美洲最大国家亚马孙雨林的斑点大型猫科动物。",
+        "fact": "美洲豹是美洲大陆最大的猫科动物，在水中也很擅长捕猎。"
+      },
+      "es": {
+        "prompt": "Jaguar",
+        "hint": "Es un gran felino manchado que vive en la selva amazónica del país más grande de América del Sur.",
+        "fact": "El jaguar es el felino más grande de América y caza con destreza incluso en el agua."
+      },
+      "fr": {
+        "prompt": "Jaguar",
+        "hint": "C'est un grand félin tacheté qui vit dans la forêt amazonienne du plus grand pays d'Amérique du Sud.",
+        "fact": "Le jaguar est le plus grand félin d'Amérique et il chasse aussi bien dans l'eau."
+      }
+    }
+  },
+  {
+    "id": "animals_aus_koala",
+    "category": "animals",
+    "emoji": "🐨",
+    "prompt": "코알라",
+    "promptEn": "Koala",
+    "countryId": "AUS",
+    "lat": -35.2809,
+    "lng": 149.13,
+    "continent": "오세아니아",
+    "hint": "오세아니아 대륙 나라의 유칼립투스 숲에 사는, 하루 18~22시간 잠을 자는 동물이에요.",
+    "fact": "코알라는 유칼립투스 잎을 주식으로 먹는 유대류로, 호주 동부 해안의 숲에 살아요.",
+    "difficulty": 1,
+    "i18n": {
+      "en": {
+        "hint": "An animal that sleeps 18 to 22 hours a day in the eucalyptus forests of a country on the Oceanian continent.",
+        "fact": "The koala is a marsupial that eats mainly eucalyptus leaves and lives in forests along the eastern coast of Australia."
+      },
+      "ja": {
+        "prompt": "コアラ",
+        "hint": "オセアニア大陸の国のユーカリ林にすみ、1日18〜22時間も眠る動物です。",
+        "fact": "コアラはユーカリの葉を主食にする有袋類で、オーストラリア東海岸の森にすんでいます。"
+      },
+      "zh": {
+        "prompt": "考拉",
+        "hint": "生活在海洋洲大陆国家桉树林中、每天睡18到22小时的动物。",
+        "fact": "考拉是以桉树叶为主食的有袋类动物，生活在澳大利亚东海岸的森林里。"
+      },
+      "es": {
+        "prompt": "Koala",
+        "hint": "Es un animal que duerme de 18 a 22 horas al día en los bosques de eucaliptos de un país del continente oceánico.",
+        "fact": "El koala es un marsupial que se alimenta principalmente de hojas de eucalipto y vive en los bosques de la costa oriental de Australia."
+      },
+      "fr": {
+        "prompt": "Koala",
+        "hint": "C'est un animal qui dort de 18 à 22 heures par jour dans les forêts d'eucalyptus d'un pays du continent océanien.",
+        "fact": "Le koala est un marsupial qui se nourrit surtout de feuilles d'eucalyptus et vit dans les forêts de la côte est de l'Australie."
+      }
+    }
+  },
+  {
+    "id": "animals_nzl_kiwi",
+    "category": "animals",
+    "emoji": "🐦",
+    "prompt": "키위새",
+    "promptEn": "Kiwi Bird",
+    "countryId": "NZL",
+    "lat": -43.6514,
+    "lng": 170.7786,
+    "continent": "오세아니아",
+    "hint": "오세아니아 남쪽 섬나라의 국조(國鳥)로, 날지 못하고 땅에서 사는 새예요.",
+    "fact": "키위는 뉴질랜드에만 사는 날지 못하는 새로, 뉴질랜드 사람들도 '키위'라고 부르며 국조로 삼아요.",
+    "difficulty": 2,
+    "i18n": {
+      "en": {
+        "hint": "A flightless ground bird that is the national bird of an island country south of Oceania.",
+        "fact": "The kiwi is a flightless bird found only in New Zealand, and New Zealanders also call themselves 'Kiwis' and treat it as their national bird."
+      },
+      "ja": {
+        "prompt": "キーウィ",
+        "hint": "オセアニア南部の島国の国鳥で、飛べずに地面で暮らす鳥です。",
+        "fact": "キーウィはニュージーランドだけにすむ飛べない鳥で、ニュージーランド人も「キーウィ」と呼ばれ、国鳥とされています。"
+      },
+      "zh": {
+        "prompt": "几维鸟",
+        "hint": "大洋洲南部岛国的国鸟，不会飞、生活在地面的鸟。",
+        "fact": "几维鸟是只生活在新西兰的不会飞的鸟，新西兰人也自称为“Kiwi”，并把它作为国鸟。"
+      },
+      "es": {
+        "prompt": "Kiwi",
+        "hint": "Es un ave no voladora que vive en el suelo y es el ave nacional de un país insular al sur de Oceanía.",
+        "fact": "El kiwi es un ave no voladora que solo vive en Nueva Zelanda; los neozelandeses también se llaman 'kiwis' y lo consideran su ave nacional."
+      },
+      "fr": {
+        "prompt": "Kiwi",
+        "hint": "C'est un oiseau incapable de voler qui vit au sol et qui est l'oiseau national d'un pays insulaire au sud de l'Océanie.",
+        "fact": "Le kiwi est un oiseau incapable de voler qui ne vit qu'en Nouvelle-Zélande ; les Néo-Zélandais se surnomment aussi « Kiwis » et en font leur oiseau national."
+      }
+    }
+  }
+]
