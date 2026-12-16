@@ -11,6 +11,7 @@
     "continent": "아시아",
     "hint": "한반도 남쪽 나라의 천연기념물로 지정된 충견이에요.",
     "fact": "진돗개는 천연기념물 제53호로, 귀가 쫑긋 서고 꼬리가 둥글게 말린 토종개예요.",
+    "imageAsset": "assets/images/animals/animals_kor_jindo.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -51,6 +52,7 @@
     "continent": "아시아",
     "hint": "동아시아 섬나라 혼슈가 원산지인 작은 사냥개예요.",
     "fact": "시바견은 1936년 일본의 천연기념물로 지정된 6가지 토종개 가운데 하나예요.",
+    "imageAsset": "assets/images/animals/animals_jpn_shiba.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -91,6 +93,7 @@
     "continent": "아시아",
     "hint": "대나무 숲이 많은 아시아 대국의 국보 동물이에요.",
     "fact": "자이언트 판다는 하루의 절반 넘는 시간을 대나무를 먹으며 보내요.",
+    "imageAsset": "assets/images/animals/animals_chn_panda.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -131,6 +134,7 @@
     "continent": "아시아",
     "hint": "남아시아 아대륙에서 '국민 동물'로 불리는 호랑이예요.",
     "fact": "벵골호랑이는 인도의 국수(國獸)로, 야생 개체 수가 줄어 보호에 힘쓰고 있어요.",
+    "imageAsset": "assets/images/animals/animals_ind_bengal_tiger.webp",
     "difficulty": 2,
     "i18n": {
       "en": {
@@ -171,6 +175,7 @@
     "continent": "아시아",
     "hint": "동남아시아 섬나라의 코모도 섬에 사는 세계 최대 도마뱀.",
     "fact": "코모도왕도마뱀은 몸길이 3m, 몸무게 70kg 이상까지 자라며 코모도국립공원에서 보호돼요.",
+    "imageAsset": "assets/images/animals/animals_idn_komodo.webp",
     "difficulty": 3,
     "i18n": {
       "en": {
@@ -211,6 +216,7 @@
     "continent": "유럽",
     "hint": "유럽 서쪽 섬나라를 상징하는 주름진 얼굴의 개예요.",
     "fact": "잉글리시 불독은 투견이 금지된 뒤 온순한 반려견으로 개량된 영국의 상징적인 견종이에요.",
+    "imageAsset": "assets/images/animals/animals_gbr_bulldog.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -251,6 +257,7 @@
     "continent": "유럽",
     "hint": "유럽 서쪽 '육각형 지도' 나라의 국가 상징인 수탉이에요.",
     "fact": "갈리아 수탉은 프랑스의 상징으로, 라틴어 '갈루스'가 수탉을 뜻하는 데서 이름이 왔어요.",
+    "imageAsset": "assets/images/animals/animals_fra_rooster.webp",
     "difficulty": 3,
     "i18n": {
       "en": {
@@ -291,6 +298,7 @@
     "continent": "유럽",
     "hint": "알프스 산맥의 눈 덮인 산길에서 조난자를 구하던 대형견이에요.",
     "fact": "세인트버나드는 스위스 알프스의 그레이트 세인트버나드 수도원에서 구조견으로 길러졌어요.",
+    "imageAsset": "assets/images/animals/animals_che_saint_bernard.webp",
     "difficulty": 2,
     "i18n": {
       "en": {
@@ -331,6 +339,7 @@
     "continent": "유럽",
     "hint": "북대서양 화산섬 나라의, 5가지 걸음걸이를 가진 작은 말이에요.",
     "fact": "아이슬란드 말은 약 1,000년 동안 다른 품종과 섞이지 않고 순혈을 지켜 온 품종이에요.",
+    "imageAsset": "assets/images/animals/animals_isl_horse.webp",
     "difficulty": 2,
     "i18n": {
       "en": {
@@ -371,6 +380,7 @@
     "continent": "아프리카",
     "hint": "아프리카 동남쪽 큰 섬 나라에만 사는 원숭이를 닮은 영장류예요.",
     "fact": "꼬리감는여우원숭이는 마다가스카르에만 사는 고유종으로, 검고 흰 고리무늬 꼬리가 특징이에요.",
+    "imageAsset": "assets/images/animals/animals_mdg_lemur.webp",
     "difficulty": 2,
     "i18n": {
       "en": {
@@ -411,6 +421,7 @@
     "continent": "아프리카",
     "hint": "세렝게티 초원이 있는 동아프리카 나라를 대표하는 '백수의 왕'이에요.",
     "fact": "탄자니아의 세렝게티국립공원은 아프리카 사자가 많이 사는 곳 중 하나예요.",
+    "imageAsset": "assets/images/animals/animals_tza_lion.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -451,6 +462,7 @@
     "continent": "아프리카",
     "hint": "아프리카 남쪽 끝 나라의 해변에 사는, 당나귀 울음소리를 내는 펭귄이에요.",
     "fact": "아프리카펭귄은 남아프리카공화국 케이프타운 주변 해안에 살며 '잭애스 펭귄'이라고도 불려요.",
+    "imageAsset": "assets/images/animals/animals_zaf_penguin.webp",
     "difficulty": 3,
     "i18n": {
       "en": {
@@ -491,6 +503,7 @@
     "continent": "아프리카",
     "hint": "동아프리카 사바나의 상징인 '마사이기린'이 사는 나라예요.",
     "fact": "마사이기린은 케냐와 탄자니아의 사바나에 주로 살며, 현존하는 육상 동물 가운데 가장 키가 커요.",
+    "imageAsset": "assets/images/animals/animals_ken_giraffe.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -531,6 +544,7 @@
     "continent": "북아메리카",
     "hint": "중앙 아메리카 나라의 호수에 사는, 평생 아가미가 달린 도롱뇽이에요.",
     "fact": "아홀로틀은 멕시코시티 남쪽 소치밀코 호수가 원산이며, 다친 다리와 심장까지 다시 자라게 하는 재생 능력으로 유명해요.",
+    "imageAsset": "assets/images/animals/animals_mex_axolotl.webp",
     "difficulty": 2,
     "i18n": {
       "en": {
@@ -571,6 +585,7 @@
     "continent": "북아메리카",
     "hint": "북아메리카 대국의 국조(國鳥)인, 하얀 머리와 노란 부리가 특징인 맹금류예요.",
     "fact": "흰머리수리는 1782년부터 미국의 국조로 쓰였고, 2007년에 위기종 목록에서 빠졌어요.",
+    "imageAsset": "assets/images/animals/animals_usa_eagle.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -611,6 +626,7 @@
     "continent": "북아메리카",
     "hint": "북아메리카 북쪽 넓은 나라의 상징인, 댐을 짓는 반수생 설치류예요.",
     "fact": "비버는 캐나다의 국수(國獸)로, 나무를 갉아 댐을 만들어 서식지를 지켜요.",
+    "imageAsset": "assets/images/animals/animals_can_beaver.webp",
     "difficulty": 2,
     "i18n": {
       "en": {
@@ -651,6 +667,7 @@
     "continent": "남아메리카",
     "hint": "안데스산맥 중턱, 고대 잉카 문명이 있던 나라의 털복숭이 낙타 친척이에요.",
     "fact": "알파카는 페루와 볼리비아의 안데스 고원에서 6,000년 넘게 길러 온 가축으로, 잉카 시대부터 부드러운 털로 직물을 짰어요.",
+    "imageAsset": "assets/images/animals/animals_per_alpaca.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -691,6 +708,7 @@
     "continent": "남아메리카",
     "hint": "남아메리카 최대 나라의 아마존 열대우림에 사는 점박이 대형 고양잇과 동물이에요.",
     "fact": "재규어는 아메리카 대륙에서 가장 큰 고양잇과 동물로, 물속에서도 사냥을 잘해요.",
+    "imageAsset": "assets/images/animals/animals_bra_jaguar.webp",
     "difficulty": 2,
     "i18n": {
       "en": {
@@ -731,6 +749,7 @@
     "continent": "오세아니아",
     "hint": "오세아니아 대륙 나라의 유칼립투스 숲에 사는, 하루 18~22시간 잠을 자는 동물이에요.",
     "fact": "코알라는 유칼립투스 잎을 주식으로 먹는 유대류로, 호주 동부 해안의 숲에 살아요.",
+    "imageAsset": "assets/images/animals/animals_aus_koala.webp",
     "difficulty": 1,
     "i18n": {
       "en": {
@@ -771,6 +790,7 @@
     "continent": "오세아니아",
     "hint": "오세아니아 남쪽 섬나라의 국조(國鳥)로, 날지 못하고 땅에서 사는 새예요.",
     "fact": "키위는 뉴질랜드에만 사는 날지 못하는 새로, 뉴질랜드 사람들도 '키위'라고 부르며 국조로 삼아요.",
+    "imageAsset": "assets/images/animals/animals_nzl_kiwi.webp",
     "difficulty": 2,
     "i18n": {
       "en": {
