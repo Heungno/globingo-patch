@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-16T08:50:03Z",
+  "version": 3,
+  "updatedAt": "2026-12-16T22:28:59Z",
   "quizzes": {
     "capitals": {
       "path": "quizzes/capitals.json",
@@ -27,7 +27,88 @@
       "sha256": "b05662c223caa9f9f891116ce3e412da1dcf67ea65f21843c59f0d3c0e93028f"
     }
   },
-  "images": {},
+  "images": {
+    "assets/images/animals/animals_aus_koala.webp": {
+      "path": "images/animals/animals_aus_koala.webp",
+      "sha256": "e47acc8a098ac145e8119faa53f5ea9877862a556ad84abec751018cc53523ad"
+    },
+    "assets/images/animals/animals_bra_jaguar.webp": {
+      "path": "images/animals/animals_bra_jaguar.webp",
+      "sha256": "66910150a2b06a9b8ba95664d346f75beb936fb33d2fbf4a8995b6f25015e194"
+    },
+    "assets/images/animals/animals_can_beaver.webp": {
+      "path": "images/animals/animals_can_beaver.webp",
+      "sha256": "d0d4e3451876cdf06c457c4a8b322016acc8222eca444c082bffd14fa17e41ce"
+    },
+    "assets/images/animals/animals_che_saint_bernard.webp": {
+      "path": "images/animals/animals_che_saint_bernard.webp",
+      "sha256": "89e932451f8a7704da32470751aca016a055114db750a57ca2b377238c8bca4c"
+    },
+    "assets/images/animals/animals_chn_panda.webp": {
+      "path": "images/animals/animals_chn_panda.webp",
+      "sha256": "7fa21cfe1172ccb9ed452496e08b4c1cabbc019b1ca9a37f1d351a197dde701c"
+    },
+    "assets/images/animals/animals_fra_rooster.webp": {
+      "path": "images/animals/animals_fra_rooster.webp",
+      "sha256": "41cd975909c66674bfcad5cc5126c7576bee61733bc0b2f60704272d73fed65b"
+    },
+    "assets/images/animals/animals_gbr_bulldog.webp": {
+      "path": "images/animals/animals_gbr_bulldog.webp",
+      "sha256": "e499162f5f63e2241ed518ca055942519145c13061b2d6fd262ff892d1fac113"
+    },
+    "assets/images/animals/animals_idn_komodo.webp": {
+      "path": "images/animals/animals_idn_komodo.webp",
+      "sha256": "4f0a38498fbac6b553ab6b1fb129b3d34ac817c7b9cebfeffe4f45cb68289380"
+    },
+    "assets/images/animals/animals_ind_bengal_tiger.webp": {
+      "path": "images/animals/animals_ind_bengal_tiger.webp",
+      "sha256": "31301db7b936f017c126d2a8d1929a4115ec0c8f2ae53418a8c3875e46fd770d"
+    },
+    "assets/images/animals/animals_isl_horse.webp": {
+      "path": "images/animals/animals_isl_horse.webp",
+      "sha256": "828912ded3714b12e7fdad581fb932db7ce30ebb510adb05f39fc33deb8389a1"
+    },
+    "assets/images/animals/animals_jpn_shiba.webp": {
+      "path": "images/animals/animals_jpn_shiba.webp",
+      "sha256": "711c759c7dd733851e212677e33e9015da223733c407c2ca0859c66a5b010ac5"
+    },
+    "assets/images/animals/animals_ken_giraffe.webp": {
+      "path": "images/animals/animals_ken_giraffe.webp",
+      "sha256": "ca9d1345dc486a84e3beedbe971d5785d3b1eaba828824cc584fddd4f3ad16e9"
+    },
+    "assets/images/animals/animals_kor_jindo.webp": {
+      "path": "images/animals/animals_kor_jindo.webp",
+      "sha256": "a34589fe60ca66efbc8f9160950ef4383d04a27b96c3e2d055dad2ccc7336f5a"
+    },
+    "assets/images/animals/animals_mdg_lemur.webp": {
+      "path": "images/animals/animals_mdg_lemur.webp",
+      "sha256": "d9041c139e2b526387678802667d0936d82518089b72857f9b8bf484719653af"
+    },
+    "assets/images/animals/animals_mex_axolotl.webp": {
+      "path": "images/animals/animals_mex_axolotl.webp",
+      "sha256": "b501b3b6e179d48a3c628189ad333d42a511e8efd2d5ae35b1765b036918e1e3"
+    },
+    "assets/images/animals/animals_nzl_kiwi.webp": {
+      "path": "images/animals/animals_nzl_kiwi.webp",
+      "sha256": "e2f50bd24fc9ce38eed9641378c8e4695fb90941354d28a91621cd62d00de04a"
+    },
+    "assets/images/animals/animals_per_alpaca.webp": {
+      "path": "images/animals/animals_per_alpaca.webp",
+      "sha256": "8023aaec8866575c34015e1810564b4772563a51431ef432d6db1ee1de68ff80"
+    },
+    "assets/images/animals/animals_tza_lion.webp": {
+      "path": "images/animals/animals_tza_lion.webp",
+      "sha256": "a912e00ed2d2451cd428ba869dc2764eff6919ddc94bc6a6cd4581dc6d56eb4b"
+    },
+    "assets/images/animals/animals_usa_eagle.webp": {
+      "path": "images/animals/animals_usa_eagle.webp",
+      "sha256": "fe26bf20f3e77ac08af5502323f036f9e22b5b9ddef2e9eaef2115fae55eb46c"
+    },
+    "assets/images/animals/animals_zaf_penguin.webp": {
+      "path": "images/animals/animals_zaf_penguin.webp",
+      "sha256": "756a5a6234f1beb2754f41c6f88cf759b1e580bb4348e5a372c3acd4b1607dc4"
+    }
+  },
   "packs": [
     {
       "id": "animals",
@@ -43,7 +124,7 @@
       "colorHex": "#16A34A",
       "access": "free",
       "path": "packs/animals.json",
-      "sha256": "08991218ed9dc25204098fb8c705e04d7be575f00ac12d67722293446c4f1635"
+      "sha256": "6bdd2290859a67e1a4740bca9ed8ef96a4a51b4e716542dc41dfc4a78b6732ff"
     }
   ]
 }
